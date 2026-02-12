@@ -1,8 +1,7 @@
 # Spanish translations for icon-switcher@mcoyle package.
-# Copyright (C) 2026 THE icon-switcher@mcoyle'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the icon-switcher@mcoyle package.
 # Michael Coyle <Michael@jennaudio.com>, 2026.
-#
+
 msgid ""
 msgstr ""
 "Project-Id-Version: icon-switcher@mcoyle 1960.jennaudio.com\n"
@@ -17,10 +16,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: extension.js:78 extension.js:81
+#: extension.js:78 extension.js:80
 msgid "Icon Theme Switcher"
 msgstr "Cambiador de Temas de Iconos"
 
-#: extension.js:115
-msgid "Refresh Icon List…"
-msgstr "Refrescar Lista de Iconos…"
+#: extension.js:119
+msgid "Refresh List"
+msgstr "Refrescar Lista"
+
+#:extension.js:114
+msgid "Select Icon Theme"
+msgstr "Seleccionar tema de iconos"
+
+#:extension.js:140
+msgid "Select Accent Color"
+msgstr "Seleccionar color de acento"
+
+#:extension.js:22
+msgid "Blue"
+msgstr "Azul"
+
+#:extension.js:22
+msgid "Teal"
+msgstr "Verde azulaso"
+
+#:extension.js:22
+msgid "Green"
+msgstr "Verde"
+
+#:extension.js:22
+msgid "Yellow"
+msgstr "Amarillo"
+
+#:extension.js:22
+msgid "Orange"
+msgstr "Naranja"
+
+#:extension.js:22
+msgid "Red"
+msgstr "Rojo"
+
+#:extension.js:22
+msgid "Pink"
+msgstr "Rosa"
+
+#:extension.js:22
+msgid "Purple"
+msgstr "Morado"
+
+#:extension.js:22
+msgid "Slate"
+msgstr "Color pizarra"

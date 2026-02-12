@@ -2,7 +2,7 @@
 
 A lightweight GNOME Shell extension that adds a quick-access menu to the Top Bar for switching between installed icon themes. 
 
-![Icon Switcher Demo](IconSwitcher.gif)
+![Icon Switcher Demo](IconSwitcherV2.gif)
 
 ## Features
 * **Auto-Discovery**: Scans both system-wide (`/usr/share/icons`) and user-local (`~/.local/share/icons`) directories.
@@ -13,7 +13,7 @@ A lightweight GNOME Shell extension that adds a quick-access menu to the Top Bar
 
 ## Installation
 
-[![GNOME Extensions](https://github.com/andyholmes/gnome-shell-extensions-badge/raw/master/get-it-on-ego.png)](https://extensions.gnome.org/extension/9206/icon-theme-switcher/)
+[![GNOME Extensions] (get-it-on-ego.png)] (https://extensions.gnome.org/extension/9206/icon-theme-switcher/)
 
 
 ### Option 2: Using git

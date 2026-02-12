@@ -1,5 +1,4 @@
 # French translations for icon-switcher@mcoyle package.
-# Copyright (C) 2026 THE icon-switcher@mcoyle'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the icon-switcher@mcoyle package.
 # Michael Coyle <Michael@jennaudio.com>, 2026.
 #
@@ -17,10 +16,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: extension.js:78 extension.js:81
+#: extension.js:78 extension.js:80
 msgid "Icon Theme Switcher"
-msgstr "Sélecteur de Thème d'Icônes"
+msgstr "Commutateur de thème d'icônes"
 
-#: extension.js:115
-msgid "Refresh Icon List…"
-msgstr "Actualiser la Liste des Icônes…"
+#: extension.js:119
+msgid "Refresh List"
+msgstr "Liste de rafraîchissement"
+
+#:extension.js:114
+msgid "Select Icon Theme"
+msgstr "Sélectionnez le thème d'icônes"
+
+#:extension.js:140
+msgid "Select Accent Color"
+msgstr "Sélectionnez la couleur d'accent"
+
+#:extension.js:22
+msgid "Blue"
+msgstr "Bleu"
+
+#:extension.js:22
+msgid "Teal"
+msgstr "Turquoise"
+
+#:extension.js:22
+msgid "Green"
+msgstr "Vert"
+
+#:extension.js:22
+msgid "Yellow"
+msgstr "Jaune"
+
+#:extension.js:22
+msgid "Orange"
+msgstr "Orange"
+
+#:extension.js:22
+msgid "Red"
+msgstr "Rouge"
+
+#:extension.js:22
+msgid "Pink"
+msgstr "Rose"
+
+#:extension.js:22
+msgid "Purple"
+msgstr "Violet"
+
+#:extension.js:22
+msgid "Slate"
+msgstr "Ardoise"
